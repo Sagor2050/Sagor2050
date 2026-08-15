@@ -1,83 +1,47 @@
-# Hi there, I'm Sagor Sutra Dhor (SD)
+# Hi, I'm Sagor Sutra Dhor (SD) 👋
 
-CS Undergrad @ Brooklyn College  
-From Bangladesh 🇧🇩 | Living in the USA 🇺🇸 | International Student 
-Full-Stack Developer | AI Integration | Research Assistant  
+**CS Undergraduate @ Brooklyn College | Full-Stack Developer | AI/RAG Researcher**
 
----
-
-## Current Focus
-
-- Building **AlgoDeck**, an adaptive learning platform for CS students
-- Developing AI tutoring and RAG-based academic support systems
-- Researching connections between CS curriculum topics and software vulnerabilities
-- Working as a Data Structures Teaching Assistant
-
----
+🇧🇩 From Bangladesh · 🇺🇸 Based in New York
 
 ## About Me
 
-I'm a Computer Science student passionate about building practical, scalable software that helps people learn, solve problems, and use AI more effectively.
+I'm a Computer Science student focused on **full-stack development, AI-powered systems, RAG, and software vulnerability research**.
 
-- BS in Computer Science, Brooklyn College, expected May 2027
-- Undergraduate Research Assistant at CUNY-MASSLAB
-- Teaching Assistant for CISC 3130: Data Structures
-- Interested in full-stack development, AI-powered tools, RAG systems, and open-source research
-- Sharing study abroad, tech, and student life content on YouTube
-
----
+- 🎓 B.S. Computer Science, Brooklyn College | GPA: **3.61** | Expected May 2027
+- 🔬 Undergraduate Research Assistant at **CUNY-MASSLAB**
+- 👨‍🏫 Teaching Assistant for **CISC 3130: Data Structures**, supporting **40+ students**
+- 🧠 Built a course-grounded **AI tutoring backend** using RAG, FastAPI, PostgreSQL/pgvector, Gemini, and Ollama
+- 🔐 Researched **CS2023 → CWE mapping**, covering **500+ knowledge-CWE pairs**
+- 🏆 Tow Summer URP & Tow Mentoring and Research Program Fellow
 
 ## Featured Projects
 
-### AlgoDeck - Adaptive Learning Platform
-A full-stack CS learning platform using spaced repetition and progress tracking.
+### 🧠 AlgoDeck
+Adaptive CS learning platform with **1,000+ questions**, spaced repetition, progress tracking, and learning analytics.
 
-**Tech:** Next.js, TypeScript, PostgreSQL, AWS
+**Next.js · TypeScript · PostgreSQL · AWS**
 
-### BCStudentMart - Student Marketplace
-A peer-to-peer marketplace for students with authentication, listings, and real-time chat.
+### 🛒 BCStudentMart
+Peer-to-peer student marketplace with **100+ listings**, authentication, real-time messaging, and responsive UI.
 
-**Tech:** React, Firebase, Vite, Tailwind CSS
+**React · Firebase · Vite · Tailwind**
 
-### AI Tutoring Backend
-A course-grounded tutoring backend with RAG, conversation tracking, instructor review, and learner feedback workflows.
+### 🤖 AI Tutoring Backend
+Course-grounded tutoring system with RAG, conversation tracking, instructor review, learner feedback, and cited responses.
 
-**Tech:** Python, FastAPI, PostgreSQL, pgvector, Gemini, Ollama
-
----
+**Python · FastAPI · PostgreSQL · pgvector · Gemini · Ollama**
 
 ## Tech Stack
 
-**Languages**  
-Java, Python, C++, TypeScript, JavaScript, HTML, CSS, SQL
+**Languages:** Python, Java, C++, TypeScript, JavaScript, SQL  
+**Frontend:** React, Next.js, Vite, Tailwind CSS  
+**Backend:** Node.js, Express, FastAPI  
+**Cloud/Tools:** PostgreSQL, Firebase, AWS, Git, GitHub Actions
 
-**Frontend**  
-React, Next.js, Vite, Tailwind CSS
+## Connect
 
-**Backend & Tools**  
-Node.js, Express.js, FastAPI, Git, GitHub, GitHub Actions
-
-**Databases & Cloud**  
-PostgreSQL, pgvector, Firebase, AWS EC2, AWS S3
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sagor2050&show_icons=true&theme=radical&hide_rank=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sagor2050&theme=radical" height="165"/>
-</p>
-
----
-
-## Let's Connect
-
-- Email: [sagorsd975@gmail.com](mailto:sagorsd975@gmail.com)
-- Portfolio: [MyPortfolio](https://sagorsutradhor.com)
-- LinkedIn: [linkedin.com/in/sdsagor](https://www.linkedin.com/in/sdsagor)
-- YouTube: [@StudyInTheUSA](https://www.youtube.com/@StudyInTheUSA)
-
----
-
-> “Code is like humor. When you have to explain it, it’s bad.” – Cory House
+📧 [Email](mailto:sagorsd975@gmail.com)  
+💼 [LinkedIn](https://linkedin.com/in/sdsagor)  
+🌐 [Portfolio](https://sagorsutradhor.com)  
+▶️ [YouTube](https://www.youtube.com/@StudyInTheUSA)
