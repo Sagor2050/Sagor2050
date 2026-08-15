@@ -74,7 +74,7 @@ PostgreSQL, pgvector, Firebase, AWS EC2, AWS S3
 ## Let's Connect
 
 - Email: [sagorsd975@gmail.com](mailto:sagorsd975@gmail.com)
-- Portfolio: [sagor2050.github.io/MyPortfolio](https://sagor2050.github.io/MyPortfolio)
+- Portfolio: [MyPortfolio](https://sagorsutradhor.com)
 - LinkedIn: [linkedin.com/in/sdsagor](https://www.linkedin.com/in/sdsagor)
 - YouTube: [@StudyInTheUSA](https://www.youtube.com/@StudyInTheUSA)
 
