@@ -17,6 +17,10 @@ I'm a Computer Science student focused on **full-stack development, AI-powered s
 
 ## Featured Projects
 
+### 🔐 [webvulmap](https://github.com/RealVulnerabilityEdu/webvulmap) — CS2023 → CWE mapping
+Curriculum JSONizer and mapping pipeline for the Real Vulnerability Education project. This is the Public version of the project not up to date.
+
+
 ### 🧠 AlgoDeck
 Adaptive CS learning platform with **1,000+ questions**, spaced repetition, progress tracking, and learning analytics.
 
