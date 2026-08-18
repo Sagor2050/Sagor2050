@@ -8,7 +8,7 @@
 
 I'm a Computer Science student focused on **full-stack development, AI-powered systems, RAG, and software vulnerability research**.
 
-- 🎓 B.S. Computer Science, Brooklyn College | GPA: **3.61** | Expected May 2027
+- 🎓 B.S. Computer Science, Brooklyn College | GPA: **3.61** | Expected December 2027
 - 🔬 Undergraduate Research Assistant at **CUNY-MASSLAB**
 - 👨‍🏫 Teaching Assistant for **CISC 3130: Data Structures**, supporting **40+ students**
 - 🧠 Built a course-grounded **AI tutoring backend** using RAG, FastAPI, PostgreSQL/pgvector, Gemini, and Ollama
